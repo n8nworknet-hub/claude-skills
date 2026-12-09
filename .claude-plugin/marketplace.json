@@ -1,0 +1,12 @@
+{
+  "name": "n8nworknet-skills",
+  "description": "Practical Claude Code skills from daily use across many projects.",
+  "owner": { "name": "n8nworknet-hub" },
+  "plugins": [
+    {
+      "name": "guardrails",
+      "source": "./plugins/guardrails",
+      "description": "Explain before anything irreversible, keep secrets out of chat and git, run a checklist before every commit."
+    }
+  ]
+}

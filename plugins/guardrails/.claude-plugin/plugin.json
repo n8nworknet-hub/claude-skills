@@ -1,0 +1,10 @@
+{
+  "name": "guardrails",
+  "description": "Three skills that make Claude careful: explain before anything irreversible, keep secrets out of chat and git, run a checklist before every commit.",
+  "version": "0.1.0",
+  "author": { "name": "n8nworknet-hub" },
+  "homepage": "https://github.com/n8nworknet-hub/claude-skills",
+  "repository": "https://github.com/n8nworknet-hub/claude-skills",
+  "license": "MIT",
+  "keywords": ["safety", "guardrails", "secrets", "git", "pre-commit", "destructive-commands"]
+}
