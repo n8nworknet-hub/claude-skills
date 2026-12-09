@@ -1,12 +1,24 @@
 {
   "name": "n8nworknet-skills",
   "description": "Practical Claude Code skills from daily use across many projects.",
-  "owner": { "name": "n8nworknet-hub" },
+  "owner": {
+    "name": "n8nworknet-hub"
+  },
   "plugins": [
     {
       "name": "guardrails",
       "source": "./plugins/guardrails",
       "description": "Explain before anything irreversible, keep secrets out of chat and git, run a checklist before every commit."
+    },
+    {
+      "name": "web-qa",
+      "source": "./plugins/web-qa",
+      "description": "Trace a CSS bug to the rule that wins, find light-colour leaks in a dark theme, audit mobile layouts, smoke-test an HTTP API."
+    },
+    {
+      "name": "content-pipeline",
+      "source": "./plugins/content-pipeline",
+      "description": "Download with yt-dlp, move files through Google Drive, drive n8n workflows over its API, post to TikTok."
     }
   ]
 }

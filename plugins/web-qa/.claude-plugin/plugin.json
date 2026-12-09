@@ -1,0 +1,10 @@
+{
+  "name": "web-qa",
+  "description": "Four web QA skills: trace a CSS bug to the rule that wins, find light-colour leaks in a dark theme, audit mobile layouts, smoke-test an HTTP API.",
+  "version": "0.1.0",
+  "author": { "name": "n8nworknet-hub" },
+  "homepage": "https://github.com/n8nworknet-hub/claude-skills",
+  "repository": "https://github.com/n8nworknet-hub/claude-skills",
+  "license": "MIT",
+  "keywords": ["css", "dark-mode", "mobile", "responsive", "api-testing", "qa"]
+}

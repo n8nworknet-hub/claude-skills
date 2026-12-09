@@ -1,0 +1,10 @@
+{
+  "name": "content-pipeline",
+  "description": "Four skills for a short-video pipeline: download with yt-dlp, move files through Google Drive, drive n8n workflows over its API, post to TikTok through the Content Posting API.",
+  "version": "0.1.0",
+  "author": { "name": "n8nworknet-hub" },
+  "homepage": "https://github.com/n8nworknet-hub/claude-skills",
+  "repository": "https://github.com/n8nworknet-hub/claude-skills",
+  "license": "MIT",
+  "keywords": ["yt-dlp", "google-drive", "n8n", "tiktok", "automation", "video"]
+}
